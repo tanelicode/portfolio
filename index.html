@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <!-- Grundlegende Einstellungen -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titel der Seite -->
+    <title>Özkan Taneli | Portfolio</title>
+
+    <!-- Beschreibung für Suchmaschinen -->
+    <meta
+        name="description"
+        content="Portfolio von Özkan Taneli – angehender Fullstack Developer mit Fokus auf moderne Anwendungen und praxisnahe Projekte."
+    >
+
+    <!-- Google Analytics 4
+         Hier später deine echte ID eintragen, z. B. G-ABCD123456 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag("js", new Date());
+        gtag("config", "G-XXXXXXXXXX");
+    </script>
+
+    <!-- CSS-Datei -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Hintergrund-Effekt -->
+    <div class="background-glow background-glow-one"></div>
+    <div class="background-glow background-glow-two"></div>
+
+    <!-- Kopfbereich -->
+    <header class="site-header" id="top">
+        <nav class="navbar">
+
+            <!-- Eigenes Logo -->
+            <a href="#top" class="logo-link" aria-label="Zur Startseite">
+                <img src="assets/img/mein_logo.png" alt="Mein Logo" class="site-logo">
+            </a>
+
+            <!-- Navigation -->
+            <ul class="nav-list">
+                <li><a href="#about">Über mich</a></li>
+                <li><a href="#projects">Projekte</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+
+            <!-- Social-Links -->
+            <div class="social-links">
+                <a
+                    href="https://github.com/tanelicode"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub öffnen"
+                    class="social-link"
+                >
+                    <img src="assets/img/github_logo.png" alt="GitHub Logo" class="social-icon">
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/%C3%B6zkan-taneli-707278325/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn öffnen"
+                    class="social-link"
+                >
+                    <img src="assets/img/linkedin_logo.jpg" alt="LinkedIn Logo" class="social-icon">
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hauptinhalt -->
+    <main>
+
+        <!-- Hero-Bereich -->
+        <section class="hero">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <p class="eyebrow">Fullstack Development · Anwendungen</p>
+
+                    <h1>
+                        Ich entwickle klare, moderne und funktionale Anwendungen.
+                    </h1>
+
+                    <p class="hero-text">
+                        Ich bin Özkan Taneli und befinde mich aktuell in der Umschulung zum Fachinformatiker
+                        für Anwendungsentwicklung. Mein Fokus liegt auf Fullstack-Entwicklung und darauf,
+                        Frontend und Backend sinnvoll miteinander zu verbinden.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="button button-primary">Projekte ansehen</a>
+                        <a
+                            href="https://github.com/tanelicode"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="button button-secondary"
+                        >
+                            GitHub öffnen
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-card">
+                        <img src="assets/img/profilfoto.jpg" alt="Profilbild von Özkan Taneli" class="hero-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Über mich -->
+        <section id="about" class="section">
+            <div class="section-head">
+                <p class="section-label">Über mich</p>
+                <h2>Motiviert, strukturiert und praxisorientiert</h2>
+            </div>
+
+            <div class="content-card">
+                <p>
+                    Ich entwickle mich aktuell intensiv im Bereich Anwendungsentwicklung weiter
+                    und arbeite daran, meine Kenntnisse nicht nur zu lernen, sondern auch
+                    praktisch umzusetzen.
+                </p>
+
+                <p>
+                    Besonders spannend finde ich Aufgaben, bei denen aus einer Idee Schritt für
+                    Schritt eine funktionierende Anwendung entsteht. Dabei lege ich Wert auf
+                    Übersicht, saubere Struktur und nachvollziehbare Lösungen.
+                </p>
+
+                <p>
+                    Mein Ziel ist es, mich fachlich stetig weiterzuentwickeln und Projekte zu
+                    bauen, die technisch sinnvoll, optisch modern und für andere gut nutzbar sind.
+                </p>
+            </div>
+        </section>
+
+        <!-- Projekte -->
+        <section id="projects" class="section">
+            <div class="section-head">
+                <p class="section-label">Projekte</p>
+                <h2>Ein Auszug aus meinen Arbeiten</h2>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-topline">01</div>
+                    <h3>Taschenrechner</h3>
+                    <p>
+                        Ein eigenes Projekt mit HTML, CSS und JavaScript.
+                        Schwerpunkt war eine verständliche Bedienung und eine saubere
+                        technische Struktur.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-topline">02</div>
+                    <h3>Portfolio-Website</h3>
+                    <p>
+                        Diese Website wird fortlaufend weiterentwickelt und dient als
+                        persönliche Plattform, um Projekte, Lernfortschritte und Links
+                        übersichtlich zu präsentieren.
+                    </p>
+                    <div class="project-tags">
+                        <span>Frontend</span>
+                        <span>Responsive</span>
+                        <span>UI</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-topline">03</div>
+                    <h3>GitHub-Projekte</h3>
+                    <p>
+                        Weitere Projekte, Experimente und Lernstände veröffentliche ich
+                        gesammelt auf meinem GitHub-Profil.
+                    </p>
+                    <div class="project-tags">
+                        <span>GitHub</span>
+                        <span>Code</span>
+                        <span>Praxis</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <div class="section-head">
+                <p class="section-label">Skills</p>
+                <h2>Technologien, mit denen ich arbeite</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">PHP</div>
+                <div class="skill-card">Python</div>
+                <div class="skill-card">Java</div>
+                <div class="skill-card">SQL</div>
+                <div class="skill-card">GitHub</div>
+            </div>
+        </section>
+
+        <!-- Kontakt -->
+        <section id="contact" class="section">
+            <div class="section-head">
+                <p class="section-label">Kontakt</p>
+                <h2>Direkte Wege zu mir</h2>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-item">
+                    <span class="contact-title">E-Mail</span>
+                    <a href="mailto:it_oezkan.taneli@hotmail.com">it_oezkan.taneli@hotmail.com</a>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-title">GitHub</span>
+                    <a href="https://github.com/tanelicode" target="_blank" rel="noopener noreferrer">
+                        github.com/tanelicode
+                    </a>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-title">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/%C3%B6zkan-taneli-707278325/" target="_blank" rel="noopener noreferrer">
+                        LinkedIn Profil öffnen
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Özkan Taneli</p>
+
+            <p class="visitor-counter">
+                Besucher insgesamt:
+                <span id="visitor-count">Lädt...</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Nach-oben-Button -->
+    <a id="scrollToTopBtn" href="#top" class="scroll-to-top-button" aria-label="Nach oben">
+        <img src="assets/img/arrow-up.png" alt="Nach oben">
+    </a>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
